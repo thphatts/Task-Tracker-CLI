@@ -53,7 +53,7 @@ public class TaskCLIApp {
 
             case "list":
                 if (args.length < 2) {
-                    taskManager.listTasks("All");
+                    taskManager.listTasks("ALL");
                 } else {
                     Status filterStatus;
                     try {

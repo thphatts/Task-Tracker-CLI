@@ -83,8 +83,8 @@ public class TaskManager {
     public void listTasks(String type) {
         for (Task task : tasks) {
             String status = task.getStatus().toString().strip();
-            if (type.equals("ALL") || status.equals(type)) {
-                System.out.println(type.toString());
+            if (type.equalsIgnoreCase("ALL") || status.equalsIgnoreCase(type)) {
+                System.out.println(task);
             }
         }
     }
